@@ -1,0 +1,8 @@
+site_name: "tt"
+site_description: "tt"
+
+nav:
+  - Introduction: index.md
+
+plugins:
+  - techdocs-core
